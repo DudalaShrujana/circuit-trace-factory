@@ -1,0 +1,25 @@
+{
+  "result": "PASS: Validator caught 3/3 injected defects",
+  "clean_tasks_checked": 90,
+  "clean_tasks_all_pass": true,
+  "defects": [
+    {
+      "defect": "dead input",
+      "injected": "rewired G1 pin 0: A -> C",
+      "caught": true,
+      "validator_message": "netlist: dead input A: OUT never depends on it"
+    },
+    {
+      "defect": "wire-through-gate collision",
+      "injected": "wire 0 re-routed straight through G4",
+      "caught": true,
+      "validator_message": "geometry: wire passes through gate G4"
+    },
+    {
+      "defect": "corrupted ground-truth answer",
+      "injected": "forward_trace answer inverted",
+      "caught": true,
+      "validator_message": "forward_trace: wrong answer"
+    }
+  ]
+}

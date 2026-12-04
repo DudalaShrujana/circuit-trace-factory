@@ -1,0 +1,232 @@
+{
+  "tasks_checked": 90,
+  "tasks_passed": 90,
+  "task_failures": {},
+  "answer_balance": {
+    "forward_ones": "45/90",
+    "counterfactual_yes": "42/90"
+  },
+  "mutation_tests": {
+    "total": 36,
+    "caught": 36,
+    "missed": [],
+    "details": [
+      {
+        "tier": "easy",
+        "mutation": "m_flip_forward",
+        "caught": true,
+        "first_error": "forward_trace: wrong answer"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_flip_counterfactual",
+        "caught": true,
+        "first_error": "counterfactual_flip: wrong answer"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_missing_image",
+        "caught": true,
+        "first_error": "image: file missing"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_blank_image",
+        "caught": true,
+        "first_error": "image: blank / no contrast"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_tiny_image",
+        "caught": true,
+        "first_error": "image: too small (100, 50)"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_undefined_signal",
+        "caught": true,
+        "first_error": "netlist: G2 reads undefined/forward signal 'Z'"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_same_input_twice",
+        "caught": true,
+        "first_error": "netlist: G1 must have two different inputs"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_gate_type_change",
+        "caught": true,
+        "first_error": "forward_trace: stored gate_values disagree with recomputation"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_wrong_crossings",
+        "caught": true,
+        "first_error": "geometry: stored crossings 3 != recomputed 0"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_prompt_missing_inputs",
+        "caught": true,
+        "first_error": "forward_trace: prompt does not state the input values"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_drop_question",
+        "caught": true,
+        "first_error": "questions: need exactly forward_trace and counterfactual_flip"
+      },
+      {
+        "tier": "easy",
+        "mutation": "m_bad_tier_value",
+        "caught": true,
+        "first_error": "forward_trace: input assignment invalid"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_flip_forward",
+        "caught": true,
+        "first_error": "forward_trace: wrong answer"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_flip_counterfactual",
+        "caught": true,
+        "first_error": "counterfactual_flip: wrong answer"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_missing_image",
+        "caught": true,
+        "first_error": "image: file missing"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_blank_image",
+        "caught": true,
+        "first_error": "image: blank / no contrast"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_tiny_image",
+        "caught": true,
+        "first_error": "image: too small (100, 50)"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_undefined_signal",
+        "caught": true,
+        "first_error": "netlist: G4 reads undefined/forward signal 'Z'"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_same_input_twice",
+        "caught": true,
+        "first_error": "netlist: G1 must have two different inputs"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_gate_type_change",
+        "caught": true,
+        "first_error": "forward_trace: stored gate_values disagree with recomputation"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_wrong_crossings",
+        "caught": true,
+        "first_error": "geometry: stored crossings 4 != recomputed 1"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_prompt_missing_inputs",
+        "caught": true,
+        "first_error": "forward_trace: prompt does not state the input values"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_drop_question",
+        "caught": true,
+        "first_error": "questions: need exactly forward_trace and counterfactual_flip"
+      },
+      {
+        "tier": "medium",
+        "mutation": "m_bad_tier_value",
+        "caught": true,
+        "first_error": "forward_trace: input assignment invalid"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_flip_forward",
+        "caught": true,
+        "first_error": "forward_trace: wrong answer"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_flip_counterfactual",
+        "caught": true,
+        "first_error": "counterfactual_flip: wrong answer"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_missing_image",
+        "caught": true,
+        "first_error": "image: file missing"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_blank_image",
+        "caught": true,
+        "first_error": "image: blank / no contrast"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_tiny_image",
+        "caught": true,
+        "first_error": "image: too small (100, 50)"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_undefined_signal",
+        "caught": true,
+        "first_error": "netlist: G6 reads undefined/forward signal 'Z'"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_same_input_twice",
+        "caught": true,
+        "first_error": "netlist: G1 must have two different inputs"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_gate_type_change",
+        "caught": true,
+        "first_error": "counterfactual_flip: stored gate_values disagree with recomputation"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_wrong_crossings",
+        "caught": true,
+        "first_error": "geometry: stored crossings 7 != recomputed 4"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_prompt_missing_inputs",
+        "caught": true,
+        "first_error": "forward_trace: prompt does not state the input values"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_drop_question",
+        "caught": true,
+        "first_error": "questions: need exactly forward_trace and counterfactual_flip"
+      },
+      {
+        "tier": "hard",
+        "mutation": "m_bad_tier_value",
+        "caught": true,
+        "first_error": "forward_trace: input assignment invalid"
+      }
+    ]
+  }
+}
