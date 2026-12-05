@@ -1,4 +1,4 @@
-# CircuitTrace-Eval
+﻿# CircuitTrace-Eval
 
 **A seeded task factory that tests whether vision AI can actually read an engineering schematic.**
 Innodata AI Hackathon 2026, Challenge 02: Visual Task Factory.
@@ -131,9 +131,10 @@ The renderer is built to grow. Each extension is a small, local change to the ge
 ## AI tools disclosure
 
 - **Evaluated models (called through the Google GenAI SDK, `google-genai`):** `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`.
-- **Coding assistant:** Claude (Anthropic) was used to design and write the generator, validator, evaluator and report scripts,
-  and to help draft this README. I ran, inspected and tested all code myself.
-- **Other AI assistants:** [ADD ANY OTHER AI TOOL YOU USED, for example for planning or slide text, or delete this line.]
+- **Coding and planning assistants:** Claude (Anthropic) was used to plan the project, design and write the generator,
+  validator, evaluator and report scripts, and to draft this README and the presentation slides. Google Gemini was
+  also used for code review and for revising `src/report.py` and parts of the README. I ran, inspected and tested all
+  code myself, and checked every number in the README against the benchmark CSVs.
 - Ground-truth answers are computed by code, never by an AI model.
 
 ## Repository layout
